@@ -180,6 +180,10 @@ type
   end;
 procedure Register;
 implementation
+
+uses
+  LResources;
+
 procedure Register;
 begin
   RegisterComponents('164SYSTEMS', [TSunColGrid]);
@@ -935,4 +939,8 @@ begin
     Invalidate;
   end;
 end;
+
+initialization
+  {$I suncgridpalette.lrs}
+
 end.
